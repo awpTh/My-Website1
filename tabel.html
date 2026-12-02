@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายการเบเกอรี่</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #fdf8f5;
+            color: #3f2e26;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card-box {
+            width: 100%;
+            max-width: 850px;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 8px 24px rgba(120, 72, 48, 0.06);
+            border: 1px solid #f3e8e2;
+        }
+
+        .top-bar {
+            margin-bottom: 24px;
+            border-left: 5px solid #d97706;
+            padding-left: 14px;
+        }
+
+        .top-bar h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #451a03;
+            margin-bottom: 2px;
+        }
+
+        .top-bar p {
+            font-size: 0.9rem;
+            color: #785a4c;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th {
+            background-color: #fef3c7;
+            color: #78350f;
+            font-weight: 500;
+            font-size: 0.9rem;
+            padding: 14px 16px;
+            border-bottom: 2px solid #fde68a;
+            white-space: nowrap;
+        }
+
+        th:first-child {
+            border-top-left-radius: 10px;
+        }
+
+        th:last-child {
+            border-top-right-radius: 10px;
+        }
+
+        td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #f5ebe6;
+            vertical-align: middle;
+            font-size: 0.95rem;
+        }
+
+        tbody tr {
+            transition: background-color 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background-color: #fffbeb;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .item-photo {
+            width: 64px;
+            height: 64px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #fde68a;
+            display: block;
+        }
+
+        .sku-tag {
+            background-color: #ffedd5;
+            color: #9a3412;
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .item-name {
+            font-weight: 500;
+            color: #291d18;
+        }
+
+        .unit-price {
+            font-weight: 600;
+            color: #b45309;
+        }
+
+        .qty-pill {
+            display: inline-block;
+            background-color: #dcfce7;
+            color: #166534;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .align-right {
+            text-align: right;
+        }
+
+        .align-center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-box">
+        <div class="top-bar">
+            <h1>รายการเบเกอรี่</h1>
+            <p>ราคาและจำนวนสินค้า</p>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>รหัส</th>
+                        <th>รูปภาพ</th>
+                        <th>ชื่อขนม</th>
+                        <th class="align-right">ราคา</th>
+                        <th class="align-center">คงเหลือ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="sku-tag">B-01</span></td>
+                        <td>
+                            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=200&q=80" alt="ครัวซองต์" class="item-photo">
+                        </td>
+                        <td class="item-name">ครัวซองต์</td>
+                        <td class="align-right unit-price">65 บาท</td>
+                        <td class="align-center"><span class="qty-pill">20 ชิ้น</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="sku-tag">B-02</span></td>
+                        <td>
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&q=80" alt="เค้กช็อกโกแลต" class="item-photo">
+                        </td>
+                        <td class="item-name">เค้กช็อกโกแลต</td>
+                        <td class="align-right unit-price">85 บาท</td>
+                        <td class="align-center"><span class="qty-pill">15 ชิ้น</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="sku-tag">B-03</span></td>
+                        <td>
+                            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=200&q=80" alt="คุกกี้" class="item-photo">
+                        </td>
+                        <td class="item-name">คุกกี้</td>
+                        <td class="align-right unit-price">45 บาท</td>
+                        <td class="align-center"><span class="qty-pill">30 ชิ้น</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="sku-tag">B-04</span></td>
+                        <td>
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=200&q=80" alt="โดนัท" class="item-photo">
+                        </td>
+                        <td class="item-name">โดนัท</td>
+                        <td class="align-right unit-price">35 บาท</td>
+                        <td class="align-center"><span class="qty-pill">25 ชิ้น</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
